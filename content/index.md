@@ -20,9 +20,9 @@ zzzzls。
 - [[10-Notes/AI/本地大模型概念地图|本地大模型概念地图]] · 2026-08-21
 - [[10-Notes/系列/LangGraph/1. 序|LangGraph 系列]]（7 月新增 4 篇：序 / LangChain / LangGraph / state 与 reducer）· 2026-07-23
 - [[10-Notes/工程/pyodbc 连接旧版本 SQL Server 2008 SSL 问题|pyodbc 连接旧版本 SQL Server 2008 SSL 问题]] · 2026-06-30
-- [[10-Notes/思考/知识的错觉|知识的错觉]] · 2026-06-08
+- [[自检/思考/知识的错觉|知识的错觉]] · 2026-06-08
 - [[10-Notes/系列/claude-tips/subagent|claude-tips 系列]]（6 月新增 3 篇：代理视图 / subagent / plugin 和 market）· 2026-06-08
-- [[10-Notes/思考/为什么 vibe coding 让人变得暴躁|为什么 vibe coding 让人变得暴躁]] · 2026-05-28
+- [[自检/思考/为什么 vibe coding 让人变得暴躁|为什么 vibe coding 让人变得暴躁]] · 2026-05-28
 - [[10-Notes/系列/claude-tips/hooks|claude-tips：hooks]] · 2026-05-25
 
 ## ☕ 还算满意的
